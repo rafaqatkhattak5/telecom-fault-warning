@@ -1,6 +1,6 @@
 # 📡 Telecom Fault Early Warning
 
-screenshot_123.jpg
+Screenshot_123.jpg
 
 ## Problem
 Line faults are often noticed only after a customer complains.
