@@ -1,5 +1,7 @@
 # 📡 Telecom Fault Early Warning
 
+screenshot_123.jpg
+
 ## Problem
 Line faults are often noticed only after a customer complains.
 This app flags unusual lines early so they can be checked.
